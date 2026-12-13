@@ -26,4 +26,4 @@ npm run build
 
 Any source code in this repository is MIT licenced.
 
-Documentation is CC BY-SA 4.0 licenced.
+Documentation is CC BY-SA 4.0 licenced. 
